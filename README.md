@@ -2,7 +2,7 @@
 
 **Embedded Systems & Firmware Engineer | Sensor Validation & Hardware Tooling**
 
-B.Tech ECE (IoT). R&D Executive at Duroflex, focused on sensor data analysis and validation. Embedded Systems Trainee at Vector India.
+B.Tech ECE (IoT) · Embedded Systems Trainee (Vector India) · Focused on sensor data analysis, hardware validation, and board bring-up.
 
 ### Core stack
 
